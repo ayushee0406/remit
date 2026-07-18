@@ -1,0 +1,7 @@
+{
+  "recipient_label": "YOUR_RECIPIENT_NAME",
+  "expected_upi": "YOUR_UPI@bank",
+  "amount_usd": 650,
+  "hard_cap_usd": 800,
+  "rate_drift_pct": 2.0
+}

@@ -1,0 +1,7 @@
+config.json
+last_run.json
+chrome-profile/
+debug.png
+review_screen.png
+log.txt
+__pycache__/
